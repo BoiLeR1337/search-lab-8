@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поисковая система — как устроен поиск в сети Интернет</title>
+  <meta name="description" content="Узнайте, как работает поисковая система: от обхода страниц и построения индекса до сортировки результатов. Откройте краткий обзор и переходите к примерам.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/search.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Как работает поиск</a>
+      <nav aria-label="Разделы сайта">
+        <a href="./" aria-current="page">Обзор</a>
+        <a href="crawl.html">Обход</a>
+        <a href="indexing.html">Индексация</a>
+        <a href="ranking.html">Ранжирование</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Как работает поисковая система</h1>
+          <p class="lead">Поисковый робот находит страницы, индекс хранит сведения о них, а алгоритм ранжирования подбирает порядок результатов для запроса.</p>
+          <a class="button" href="crawl.html">Начать с обхода</a>
+        </div>
+        <figure>
+          <img src="images/pipeline.png" width="1000" height="620" alt="Схема из трёх связанных этапов поиска: обход, индекс и выдача">
+          <figcaption>Путь веб-страницы от обнаружения до поисковой выдачи.</figcaption>
+        </figure>
+      </div>
+      <section class="section" aria-labelledby="stages">
+        <h2 id="stages">Три этапа поиска</h2>
+        <div class="cards">
+          <article class="card"><h3><a href="crawl.html">Обход страниц</a></h3><p>Как робот обнаруживает URL и читает инструкции сайта.</p></article>
+          <article class="card"><h3><a href="indexing.html">Индексация</a></h3><p>Как из текстов получается словарь терминов и списки документов.</p></article>
+          <article class="card"><h3><a href="ranking.html">Ранжирование</a></h3><p>Как поисковик оценивает найденные документы и сортирует выдачу.</p></article>
+        </div>
+      </section>
+  </main>
+  <footer><div class="wrap">Принципы работы поисковой системы</div></footer>
+</body>
+</html>

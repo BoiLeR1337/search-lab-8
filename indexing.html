@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Индексация веб-страниц и работа инвертированного индекса</title>
+  <meta name="description" content="Узнайте, как индексация веб-страниц превращает тексты в списки документов. Введите слова в учебном примере и сравните результаты запросов с операциями AND и OR.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/search.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Как работает поиск</a>
+      <nav aria-label="Разделы сайта">
+        <a href="./">Обзор</a>
+        <a href="crawl.html">Обход</a>
+        <a href="indexing.html" aria-current="page">Индексация</a>
+        <a href="ranking.html">Ранжирование</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Индексация веб-страниц</h1>
+          <p class="lead">Индекс связывает термины с документами, чтобы при запросе поисковая система могла быстро найти подходящие страницы.</p>
+        </div>
+        <figure>
+          <img src="images/index.png" width="1000" height="620" alt="Два термина в инвертированном индексе со списками идентификаторов документов">
+          <figcaption>Термы «ссылки» и «страницы» встречаются в разных наборах документов.</figcaption>
+        </figure>
+      </div>
+      <div class="section article">
+        <section>
+          <h2>Структура инвертированного индекса</h2>
+          <p>Запись словаря связывает термин со списком идентификаторов документов. Список может также хранить позиции термина внутри документа.</p>
+          <h3>Как обрабатываются AND и OR</h3>
+          <p>AND оставляет документы, общие для всех списков. OR объединяет списки и убирает повторы.</p>
+        </section>
+        <section>
+          <h2>Пример поиска по трём документам</h2>
+          <form id="index-demo" class="demo">
+            <div class="demo-fields">
+              <div><label for="terms">Слова запроса</label><input id="terms" name="terms" value="страницы ссылки" autocomplete="off"></div>
+              <div><label for="mode">Операция</label><select id="mode" name="mode"><option value="and">AND</option><option value="or">OR</option></select></div>
+              <button class="button" type="submit">Найти</button>
+            </div>
+            <div id="index-results" class="demo-output" aria-live="polite"></div>
+            <noscript>Для выполнения запроса включите JavaScript.</noscript>
+          </form>
+        </section>
+      </div>
+  </main>
+  <footer><div class="wrap">Принципы работы поисковой системы</div></footer>
+</body>
+</html>

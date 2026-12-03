@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /search-lab-8/
+Disallow: /search-lab-8/css/
+Disallow: /search-lab-8/js/
+Disallow: /search-lab-8/images/
+
+Sitemap: https://boilerr1337.github.io/search-lab-8/sitemap.xml

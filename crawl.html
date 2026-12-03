@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Обход веб-страниц поисковым роботом и файлы для сайта</title>
+  <meta name="description" content="Разберите, как поисковый робот находит страницы по ссылкам и карте сайта. Посмотрите пример robots.txt и проверьте, как задать правила обхода веб-страниц.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/search.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Как работает поиск</a>
+      <nav aria-label="Разделы сайта">
+        <a href="./">Обзор</a>
+        <a href="crawl.html" aria-current="page">Обход</a>
+        <a href="indexing.html">Индексация</a>
+        <a href="ranking.html">Ранжирование</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Обход веб-страниц поисковым роботом</h1>
+          <p class="lead">Робот открывает известные URL, извлекает ссылки из ответа и добавляет найденные адреса в очередь обхода.</p>
+        </div>
+        <figure>
+          <img src="images/crawl.png" width="1000" height="620" alt="Схема обхода, в которой главная страница ведёт к каталогу и статье">
+          <figcaption>Робот обнаруживает каталог и статью по ссылкам с главной.</figcaption>
+        </figure>
+      </div>
+      <div class="section article">
+        <section>
+          <h2>Как робот узнаёт адреса</h2>
+          <p>Робот находит URL в ссылках на уже известных страницах, в карте сайта и через инструменты отправки адресов поисковой системе.</p>
+          <h3>Ссылки и карта сайта</h3>
+          <p>Внутренние ссылки помогают найти страницы по навигации. В <code>sitemap.xml</code> можно перечислить основные абсолютные URL и сообщить дату обновления.</p>
+        </section>
+        <section>
+          <h2>Правила в robots.txt</h2>
+          <p>Перед обходом робот ищет <code>/robots.txt</code> в корне хоста. Этот учебный пример закрывает путь <code>/drafts/</code> для роботов, которые соблюдают протокол.</p>
+          <pre><code>User-agent: *
+Disallow: /drafts/</code></pre>
+          <p>Правило управляет сканированием. Адрес закрытой страницы иногда появляется в поиске, если известен по ссылкам.</p>
+        </section>
+      </div>
+  </main>
+  <footer><div class="wrap">Принципы работы поисковой системы</div></footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ранжирование результатов поиска и факторы релевантности</title>
+  <meta name="description" content="Изучите ранжирование результатов поиска, модели TF-IDF и BM25, роль внешних ссылок и качество страницы. Сравните, какие признаки влияют на порядок выдачи.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/search.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Как работает поиск</a>
+      <nav aria-label="Разделы сайта">
+        <a href="./">Обзор</a>
+        <a href="crawl.html">Обход</a>
+        <a href="indexing.html">Индексация</a>
+        <a href="ranking.html" aria-current="page">Ранжирование</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Ранжирование результатов поиска</h1>
+          <p class="lead">После отбора документов поисковая система оценивает их соответствие запросу и упорядочивает выдачу по совокупности признаков.</p>
+        </div>
+        <figure>
+          <img src="images/ranking.png" width="1000" height="620" alt="Три результата поиска, отсортированные по убыванию условной оценки">
+          <figcaption>Условные оценки учебного примера идут сверху вниз по убыванию.</figcaption>
+        </figure>
+      </div>
+      <div class="section article">
+        <section>
+          <h2>Модели оценки</h2>
+          <h3>TF-IDF и BM25</h3>
+          <p>TF-IDF повышает вес термина при частом употреблении в документе и уменьшает его для терминов, распространённых во всей коллекции. BM25 учитывает длину текста и постепенно уменьшает вклад повторов слова.</p>
+          <h3>PageRank и HITS</h3>
+          <p>PageRank учитывает структуру входящих и исходящих ссылок. HITS различает авторитетные страницы и хабы, которые направляют к ним читателя.</p>
+        </section>
+        <section>
+          <h2>Признаки страницы и сайта</h2>
+          <p>Описательный <code>title</code>, логичная структура заголовков и полезное содержание раскрывают тему страницы. Внешние ссылки помогают оценить её связь с другими ресурсами.</p>
+          <p>Метаописание может использоваться в сниппете. Текст <code>alt</code> передаёт содержание изображения и помогает средствам доступности.</p>
+        </section>
+      </div>
+  </main>
+  <footer><div class="wrap">Принципы работы поисковой системы</div></footer>
+</body>
+</html>
